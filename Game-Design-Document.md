@@ -6,3 +6,5 @@
 
 **Versão 4 →** [Game Design Document.docx](https://github.com/Leandro0270/GameDev_TeacherSavesTheDay/files/11523454/Game.Design.Document.docx)
 
+**Versão Definitiva →** [Game Design Document.docx](https://github.com/Leandro0270/GameDev_TeacherSavesTheDay/files/11585517/Game.Design.Document.docx)
+
